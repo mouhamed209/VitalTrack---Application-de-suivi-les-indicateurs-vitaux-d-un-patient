@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeFragment">
+
+    <!-- Doctor Search Section -->
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- VitalTrack Title -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <!-- Add any title or additional elements here -->
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Search Doctor EditText -->
+        <EditText
+            android:id="@+id/searchDoctorEditText"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="32dp"
+            android:background="@drawable/edittext_search_background"
+            android:drawableStart="@drawable/search_icon"
+            android:drawablePadding="10dp"
+            android:ems="10"
+            android:hint="Search Doctor"
+            android:inputType="text"
+            android:textSize="16sp"
+            android:textStyle="italic" />
+
+        <!-- Doctor Categories -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <!-- Category 1 -->
+            <LinearLayout
+                android:id="@+id/category1Layout"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_margin="10dp"
+                android:background="@drawable/background_category_1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/category1ImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:srcCompat="@drawable/ic_1" />
+
+                <TextView
+                    android:id="@+id/category1TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Heart rate"
+                    android:textAlignment="center"
+                    android:textColor="#ffffff" />
+            </LinearLayout>
+
+            <!-- Category 2 -->
+            <LinearLayout
+                android:id="@+id/category2Layout"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_margin="10dp"
+                android:background="@drawable/background_category_2"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/category2ImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:srcCompat="@drawable/baseline_back_hand_24" />
+
+                <TextView
+                    android:id="@+id/category2TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Blood pressure"
+                    android:textAlignment="center"
+                    android:textColor="#ffffff" />
+            </LinearLayout>
+
+            <!-- Category 3 -->
+            <LinearLayout
+                android:id="@+id/category3Layout"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_margin="10dp"
+                android:background="@drawable/background_category_3"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/category3ImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:srcCompat="@drawable/baseline_bloodtype_24" />
+
+                <TextView
+                    android:id="@+id/category3TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Blood glucose"
+                    android:textAlignment="center"
+                    android:textColor="#ffffff" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Top Doctors Section -->
+
+    <!-- First Doctor Card -->
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Top Doctors"
+        android:textColor="#26273a"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/linearLayout" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:text="See All"
+        android:textAlignment="viewEnd"
+        android:textColor="#ff5e00"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textView5" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/background_category_2"
+        app:layout_constraintTop_toBottomOf="@id/textView5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/textView9_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="10:00 AM- 12:15 PM"
+            android:textColor="#262731"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView4_1"
+            app:layout_constraintStart_toEndOf="@+id/imageView4_1"
+            app:layout_constraintTop_toBottomOf="@+id/textView8_1" />
+
+        <ImageView
+            android:id="@+id/imageView4_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView3_1"
+            app:layout_constraintStart_toStartOf="@+id/textView8_1"
+            app:layout_constraintTop_toBottomOf="@+id/textView8_1"
+            app:srcCompat="@drawable/clock" />
+
+        <ImageView
+            android:id="@+id/imageView3_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/doc_2" />
+
+        <TextView
+            android:id="@+id/textView7_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Dr. Andy Brown"
+            android:textColor="#26273a"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/imageView3_1"
+            app:layout_constraintTop_toTopOf="@+id/imageView3_1" />
+
+        <TextView
+            android:id="@+id/textView8_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor"
+            android:textColor="#26273a"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="@+id/textView7_1"
+            app:layout_constraintTop_toBottomOf="@+id/textView7_1" />
+
+        <TextView
+            android:id="@+id/textView11_1"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/button_2"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="Appointment"
+            android:textColor="#ffffff"
+            android:textSize="10sp"
+            app:layout_constraintStart_toEndOf="@+id/textView9_1"
+            app:layout_constraintTop_toTopOf="@+id/textView9_1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <!-- Second Doctor Card -->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/background_category_1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout2">
+
+
+        <TextView
+            android:id="@+id/textView9_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="8:00 AM- 9:15 AM"
+            android:textColor="#262731"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView4_2"
+            app:layout_constraintStart_toEndOf="@+id/imageView4_2"
+            app:layout_constraintTop_toBottomOf="@+id/textView8_2" />
+
+        <ImageView
+            android:id="@+id/imageView4_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView3_2"
+            app:layout_constraintStart_toStartOf="@+id/textView8_2"
+            app:layout_constraintTop_toBottomOf="@+id/textView8_2"
+            app:srcCompat="@drawable/clock" />
+
+        <ImageView
+            android:id="@+id/imageView3_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/doc_1" />
+
+        <TextView
+            android:id="@+id/textView7_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Dr. Adam Simons"
+            android:textColor="#26273a"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/imageView3_2"
+            app:layout_constraintTop_toTopOf="@+id/imageView3_2" />
+
+        <TextView
+            android:id="@+id/textView8_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor"
+            android:textColor="#26273a"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="@+id/textView7_2"
+            app:layout_constraintTop_toBottomOf="@+id/textView7_2" />
+
+        <TextView
+            android:id="@+id/textView11_2"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/button_2"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="Appointment"
+            android:textColor="#ffffff"
+            android:textSize="10sp"
+            app:layout_constraintStart_toEndOf="@+id/textView9_2"
+            app:layout_constraintTop_toTopOf="@+id/textView9_2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="144dp"
+        android:background="@drawable/background_category_3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout2">
+
+
+        <TextView
+            android:id="@+id/textView9_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="9:00 AM- 11:00 AM"
+            android:textColor="#262731"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView4_3"
+            app:layout_constraintStart_toEndOf="@+id/imageView4_3"
+            app:layout_constraintTop_toBottomOf="@+id/textView8_3" />
+
+        <ImageView
+            android:id="@+id/imageView4_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView3_3"
+            app:layout_constraintStart_toStartOf="@+id/textView8_3"
+            app:layout_constraintTop_toBottomOf="@+id/textView8_3"
+            app:srcCompat="@drawable/clock" />
+
+        <ImageView
+            android:id="@+id/imageView3_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/doc_3" />
+
+        <TextView
+            android:id="@+id/textView7_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Dr. John Smith"
+            android:textColor="#26273a"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/imageView3_3"
+            app:layout_constraintTop_toTopOf="@+id/imageView3_3" />
+
+        <TextView
+            android:id="@+id/textView8_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor"
+            android:textColor="#26273a"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="@+id/textView7_3"
+            app:layout_constraintTop_toBottomOf="@+id/textView7_3" />
+
+        <TextView
+            android:id="@+id/textView11_3"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/button_2"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="Appointment"
+            android:textColor="#ffffff"
+            android:textSize="10sp"
+            app:layout_constraintStart_toEndOf="@+id/textView9_3"
+            app:layout_constraintTop_toTopOf="@+id/textView9_3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/kkk"
+    android:orientation="vertical"
+    tools:context=".DetailActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/detailImage"
+            android:layout_width="182dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center"
+            android:padding="8dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/img2"
+            app:layout_constraintBottom_toTopOf="@+id/detailTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <TextView
+            android:id="@+id/detailTitle"
+            android:layout_width="285dp"
+            android:layout_height="42dp"
+            android:layout_gravity="center"
+            android:background="@drawable/lavender_border"
+            android:backgroundTint="@color/white"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="Name"
+            android:textColor="@color/teal_700"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/linearLayout2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/detailImage"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <LinearLayout
+            android:id="@+id/linearLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toTopOf="@+id/textView6"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/detailTitle"
+            app:layout_constraintVertical_bias="0.5">
+
+            <!-- Category 1 -->
+            <LinearLayout
+                android:id="@+id/category1Layout"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_margin="10dp"
+                android:background="@drawable/background_category_1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/category1ImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:srcCompat="@drawable/ic_1" />
+
+                <TextView
+                    android:id="@+id/category1TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Heart rate"
+                    android:textAlignment="center"
+                    android:textColor="#ffffff" />
+            </LinearLayout>
+
+            <!-- Category 2 -->
+            <LinearLayout
+                android:id="@+id/category2Layout"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_margin="10dp"
+                android:background="@drawable/background_category_2"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/category2ImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:srcCompat="@drawable/baseline_back_hand_24" />
+
+                <TextView
+                    android:id="@+id/category2TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Blood pressure"
+                    android:textAlignment="center"
+                    android:textColor="#ffffff" />
+            </LinearLayout>
+
+            <!-- Category 3 -->
+            <LinearLayout
+                android:id="@+id/category3Layout"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_margin="10dp"
+                android:background="@drawable/background_category_3"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/category3ImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:srcCompat="@drawable/baseline_bloodtype_24" />
+
+                <TextView
+                    android:id="@+id/category3TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Blood glucose"
+                    android:textAlignment="center"
+                    android:textColor="#ffffff" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- TextViews -->
+
+        <TextView
+            android:id="@+id/detailDesc"
+            android:layout_width="276dp"
+            android:layout_height="62dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="23dp"
+            android:layout_marginTop="558dp"
+            android:layout_marginEnd="112dp"
+            android:layout_marginBottom="111dp"
+            android:background="@drawable/lavender_border"
+            android:backgroundTint="@color/white"
+            android:drawableLeft="@drawable/baseline_male_24"
+            android:drawablePadding="10dp"
+            android:maxLines="1"
+            android:padding="20dp"
+            android:text="Gender"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/detailLang"
+            android:layout_width="341dp"
+            android:layout_height="64dp"
+            android:layout_gravity="center"
+            android:background="@drawable/lavender_border"
+            android:backgroundTint="@color/white"
+            android:drawableLeft="@drawable/baseline_elderly_24"
+            android:drawablePadding="10dp"
+            android:padding="20dp"
+            android:text="Age"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/textView7"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.328"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView6"
+            app:layout_constraintVertical_bias="0.5" />
+
+
+        <com.github.clans.fab.FloatingActionMenu
+            android:id="@+id/floatingActionMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/detailDesc"
+            app:layout_constraintTop_toBottomOf="@+id/detailLang"
+            app:layout_constraintVertical_bias="0.5"
+            app:menu_colorNormal="@color/teal_700"
+            app:menu_colorPressed="@color/teal_200"
+            app:menu_fab_size="normal"
+            app:menu_icon="@drawable/baseline_view_list_24"
+            app:menu_openDirection="up"
+            app:menu_showShadow="true">
+
+            <com.github.clans.fab.FloatingActionButton
+                android:id="@+id/editButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/baseline_auto_fix_normal_24"
+                app:fab_colorNormal="@color/dark_green"
+                app:fab_showShadow="true"
+                app:fab_size="mini" />
+
+            <com.github.clans.fab.FloatingActionButton
+                android:id="@+id/deleteButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/baseline_auto_delete_24"
+                app:fab_colorNormal="@color/red"
+                app:fab_showShadow="true"
+                app:fab_size="mini" />
+
+        </com.github.clans.fab.FloatingActionMenu>
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="107dp"
+            android:layout_height="42dp"
+            android:gravity="center"
+            android:text="Age :"
+            android:textColor="@color/teal_700"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/detailLang"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.171"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/linearLayout2"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="110dp"
+            android:layout_height="39dp"
+            android:gravity="center"
+            android:text="Gender :"
+            android:textColor="@color/teal_700"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/detailDesc"
+            app:layout_constraintEnd_toStartOf="@+id/floatingActionMenu"
+            app:layout_constraintHorizontal_bias="0.245"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/detailLang"
+            app:layout_constraintVertical_bias="0.5" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
+
+

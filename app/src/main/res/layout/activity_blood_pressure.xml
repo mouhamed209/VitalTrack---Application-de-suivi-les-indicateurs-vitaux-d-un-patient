@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/custom_edittext"
+    tools:context=".BloodPressure">
+
+    <!-- EditText for heart rate -->
+
+
+    <!-- Button to save data -->
+
+    <!-- Button to check data -->
+
+    <!-- TextView to display result -->
+    <EditText
+
+        android:id="@+id/systolicBloodPressure"
+        android:layout_width="357dp"
+        android:layout_height="59dp"
+        android:background="@drawable/lavender_border"
+        android:drawableLeft="@drawable/baseline_monitor_heart_24"
+        android:drawablePadding="17dp"
+        android:ems="10"
+        android:gravity="start|center_vertical"
+        android:hint="Systolic blood pressure (mm Hg)"
+        android:inputType="number"
+        android:padding="16dp"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView4"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="339dp"
+        android:layout_height="35dp"
+        android:text="Diastolic blood pressure (mm Hg):"
+        android:textColor="@color/blue"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/diastolicBloodPressure"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/systolicBloodPressure"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <EditText
+        android:id="@+id/diastolicBloodPressure"
+        android:layout_width="357dp"
+        android:layout_height="59dp"
+        android:background="@drawable/lavender_border"
+        android:drawableLeft="@drawable/baseline_monitor_heart_24"
+        android:drawablePadding="17dp"
+        android:ems="10"
+        android:gravity="start|center_vertical"
+        android:hint="Diastolic blood pressure (mm Hg)"
+        android:inputType="number"
+        android:padding="16dp"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toTopOf="@+id/resultTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView3"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <Button
+        android:id="@+id/saveBtn"
+        android:layout_width="179dp"
+        android:layout_height="49dp"
+        android:backgroundTint="@color/teal_700"
+        android:text="Save"
+        app:layout_constraintBottom_toTopOf="@+id/clearBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/checkBtn"
+        app:layout_constraintTop_toBottomOf="@+id/resultTextView"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <Button
+        android:id="@+id/checkBtn"
+        android:layout_width="179dp"
+        android:layout_height="49dp"
+        android:backgroundTint="@color/teal_700"
+        android:text="Check"
+        app:layout_constraintBottom_toTopOf="@+id/clearBtn"
+        app:layout_constraintEnd_toStartOf="@+id/saveBtn"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/resultTextView"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <!-- Button to clear data -->
+
+    <!-- TextView for heart rate label -->
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="292dp"
+        android:layout_height="120dp"
+        android:background="@drawable/lavender_border"
+        android:text=""
+        android:textSize="18dp"
+        android:gravity="center"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/saveBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/diastolicBloodPressure"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <Button
+        android:id="@+id/clearBtn"
+        android:layout_width="228dp"
+        android:layout_height="43dp"
+        android:backgroundTint="@color/red"
+        android:text="Clear"
+        app:layout_constraintBottom_toTopOf="@+id/button"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/saveBtn"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="319dp"
+        android:layout_height="35dp"
+        android:text=" Systolic blood pressure (mm Hg):"
+        android:textColor="@color/blue"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/systolicBloodPressure"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView2"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <!-- TextView for main title -->
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="290dp"
+        android:layout_height="76dp"
+        android:gravity="center"
+        android:text=" Blood pressure"
+
+        android:textColor="@color/purple_700"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textView4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <!-- Button to go to the doctor -->
+    <Button
+        android:id="@+id/button"
+        android:layout_width="172dp"
+        android:layout_height="55dp"
+        android:text="Consult doctor"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/clearBtn"
+        app:layout_constraintVertical_bias="0.5" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

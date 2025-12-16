@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "364595224415",
+    "project_id": "store-data-realtime-4005c",
+    "storage_bucket": "store-data-realtime-4005c.appspot.com",
+    "firebase_url": "https://store-data-realtime-4005c-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364595224415:android:8c8bda9629157fe99a20ea",
+        "android_client_info": {
+          "package_name": "com.example.storedatarealtime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcuBMXgaoHOo9eRIVsCnabH9S2M1TjOm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
